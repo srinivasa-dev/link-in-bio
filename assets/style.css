@@ -295,7 +295,7 @@ svg {
   aspect-ratio: 1 / 1;
   border-radius: 50%;
   object-fit: cover;
-  object-position: center 42%;
+  object-position: center;
   background-color: #a8cbb4;
   border: 2px solid var(--border-strong);
   margin-block-end: 0.35rem;
