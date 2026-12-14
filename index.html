@@ -1,14 +1,24 @@
 <!DOCTYPE html>
-<html lang="en" data-color-scheme="light">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var savedScheme = localStorage.getItem("color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch (e) {}
+  </script>
   <title>Srinivasa Yadav – Links</title>
+  <meta name="description" content="Srinivasa Yadav – Tech Explorer &amp; App Builder. Portfolio, Bitebook, GitHub, Substack, Medium, Mobile Apps, Strava, Unsplash, and Google Maps.">
 
   <!-- Google Font: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
   <!-- CSS -->
   <link rel="stylesheet" href="./assets/style.css">
@@ -19,64 +29,264 @@
         t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "slwo1dhuy0");
-</script>
+  </script>
 </head>
 <body>
-  <main class="container flex items-center justify-center">
-    <!-- Glassmorphic Card -->
-    <section class="card" aria-label="Link in bio card">
-      <!-- Theme Toggle -->
-      <button id="themeToggle" type="button" class="theme-toggle" aria-label="Toggle dark/light theme">
-        <span id="themeEmoji" aria-hidden="true">🌙</span>
+  <main class="page">
+    <div class="shell">
+      <button id="themeToggle" type="button" class="theme-toggle">
+        <span class="theme-icon theme-icon--dark">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <span class="visually-hidden">Switch to dark theme</span>
+        </span>
+        <span class="theme-icon theme-icon--light">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <span class="visually-hidden">Switch to light theme</span>
+        </span>
       </button>
 
-      <!-- Header -->
-      <header class="card__header" aria-label="Profile header">
-        <img class="avatar" src="./assets/images/profile-pic.jpg" alt="Avatar – Srinivasa Yadav">
+      <header class="profile-header">
+        <img
+          class="avatar"
+          src="./assets/images/profile-pic.jpg"
+          alt="Srinivasa Yadav"
+          width="96"
+          height="96"
+          decoding="async"
+        >
         <h1 class="name">Srinivasa Yadav</h1>
-        <p class="subtitle">Tech Explorer & App Builder</p>
+        <p class="subtitle">Tech Explorer &amp; App Builder</p>
       </header>
 
-      <!-- Links -->
-      <nav class="links" aria-label="Primary links">
-        <a class="link-btn" href="https://srinivasa.dev" target="_blank" rel="noopener" aria-label="My Portfolio – opens in new tab">
-          <img class="btn-icon" src="https://img.icons8.com/ios-filled/24/domain.png" alt="">
-          <span>My Portfolio</span>
-        </a>
-        <a class="link-btn" href="https://github.com/srinivasa-dev" target="_blank" rel="noopener" aria-label="GitHub – opens in new tab">
-          <img class="btn-icon" src="https://img.icons8.com/ios-filled/24/000000/github.png" alt="">
-          <span>GitHub</span>
-        </a>
-        <a class="link-btn" href="https://srinivasa-yadav.medium.com" target="_blank" rel="noopener" aria-label="Medium – opens in new tab">
-          <img class="btn-icon" src="https://img.icons8.com/ios-filled/24/000000/medium-monogram.png" alt="">
-          <span>Medium</span>
-        </a>
-        <a class="link-btn" href="https://play.google.com/store/apps/dev?id=5788376498413332718" target="_blank" rel="noopener" aria-label="My Mobile Apps – opens in new tab">
-          <img class="btn-icon" src="https://img.icons8.com/ios-filled/24/000000/google-play.png" alt="">
-          <span>My Mobile Apps</span>
-        </a>
-        <a class="link-btn" href="https://strava.com/athletes/15289083" target="_blank" rel="noopener" aria-label="Strava – opens in new tab">
-          <img class="btn-icon" src="https://img.icons8.com/ios-filled/24/000000/strava.png" alt="">
-          <span>Strava</span>
-        </a>
-        <a class="link-btn" href="https://unsplash.com/@jiltedsnowman" target="_blank" rel="noopener" aria-label="Unsplash – opens in new tab">
-          <img class="btn-icon" src="https://img.icons8.com/ios-filled/24/000000/unsplash.png" alt="">
-          <span>Unsplash</span>
-        </a>
-        <a class="link-btn" href="https://maps.app.goo.gl/B16u74Jp2k3XwYuXA" target="_blank" rel="noopener" aria-label="Google Maps – opens in new tab">
-          <img class="btn-icon" src="https://img.icons8.com/ios-filled/24/000000/google-maps.png" alt="">
-          <span>Google Maps</span>
-        </a>
+      <nav class="links-nav" aria-label="Primary links">
+        <ul class="links-list">
+          <li>
+            <a class="link-row" href="https://srinivasa.dev" target="_blank" rel="noopener noreferrer">
+              <span class="link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="3"/>
+                  <path d="M3 9h18M8 4v5"/>
+                </svg>
+              </span>
+              <span class="link-label">My Portfolio</span>
+              <span class="link-meta" aria-hidden="true">srinivasa.dev</span>
+              <span class="link-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7M9 7h8v8"/>
+                </svg>
+              </span>
+              <span class="visually-hidden"> (opens in new tab)</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="link-row" href="https://thebitebook.in" target="_blank" rel="noopener noreferrer">
+              <span class="link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                  <path d="M12 7v5M10 9.5h4"/>
+                </svg>
+              </span>
+              <span class="link-label">Bitebook</span>
+              <span class="link-meta" aria-hidden="true">thebitebook.in</span>
+              <span class="link-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7M9 7h8v8"/>
+                </svg>
+              </span>
+              <span class="visually-hidden"> (opens in new tab)</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="link-row" href="https://github.com/srinivasa-dev" target="_blank" rel="noopener noreferrer">
+              <span class="link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+                  <path d="M9 18c-4.51 2-5-2-7-2"/>
+                </svg>
+              </span>
+              <span class="link-label">GitHub</span>
+              <span class="link-meta" aria-hidden="true">@srinivasa-dev</span>
+              <span class="link-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7M9 7h8v8"/>
+                </svg>
+              </span>
+              <span class="visually-hidden"> (opens in new tab)</span>
+            </a>
+          </li>
+
+          <li>
+            <details class="substack-card">
+              <summary class="link-row substack-trigger">
+                <span class="link-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16M4 8.5h16M4 13v7l8-4 8 4v-7z"/>
+                  </svg>
+                </span>
+                <span class="link-label">Substack</span>
+                <span class="link-meta" aria-hidden="true">Newsletter &amp; Topics</span>
+                <span class="substack-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6"/>
+                  </svg>
+                </span>
+              </summary>
+
+              <div class="substack-panel">
+                <div class="substack-accounts">
+                  <a class="substack-account-link" href="https://sriyadav.substack.com" target="_blank" rel="noopener noreferrer">
+                    <span class="account-kind">Publication</span>
+                    <span class="account-handle">sriyadav.substack.com</span>
+                    <span class="visually-hidden"> (opens in new tab)</span>
+                  </a>
+                  <a class="substack-account-link" href="https://substack.com/@sriyadav" target="_blank" rel="noopener noreferrer">
+                    <span class="account-kind">Profile</span>
+                    <span class="account-handle">@sriyadav</span>
+                    <span class="visually-hidden"> (opens in new tab)</span>
+                  </a>
+                </div>
+
+                <ul class="substack-topics" aria-label="Substack topics">
+                  <li>
+                    <a class="topic-pill" href="https://sriyadav.substack.com/t/tech" target="_blank" rel="noopener noreferrer">
+                      Tech &amp; Work<span class="visually-hidden"> on Substack (opens in new tab)</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="topic-pill" href="https://sriyadav.substack.com/t/cycling" target="_blank" rel="noopener noreferrer">
+                      Cycling<span class="visually-hidden"> on Substack (opens in new tab)</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="topic-pill" href="https://sriyadav.substack.com/t/mind" target="_blank" rel="noopener noreferrer">
+                      Mind<span class="visually-hidden"> on Substack (opens in new tab)</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="topic-pill" href="https://sriyadav.substack.com/t/daily" target="_blank" rel="noopener noreferrer">
+                      Daily Log<span class="visually-hidden"> on Substack (opens in new tab)</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="topic-pill" href="https://sriyadav.substack.com/t/bitebook" target="_blank" rel="noopener noreferrer">
+                      Bitebook<span class="visually-hidden"> on Substack (opens in new tab)</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </details>
+          </li>
+
+          <li>
+            <a class="link-row" href="https://srinivasa-yadav.medium.com" target="_blank" rel="noopener noreferrer">
+              <span class="link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <ellipse cx="7.2" cy="12" rx="4.2" ry="4.5"/>
+                  <ellipse cx="14.5" cy="12" rx="2.1" ry="4.1"/>
+                  <ellipse cx="19" cy="12" rx="1" ry="3.6"/>
+                </svg>
+              </span>
+              <span class="link-label">Medium</span>
+              <span class="link-meta" aria-hidden="true">srinivasa-yadav.medium.com</span>
+              <span class="link-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7M9 7h8v8"/>
+                </svg>
+              </span>
+              <span class="visually-hidden"> (opens in new tab)</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="link-row" href="https://play.google.com/store/apps/dev?id=5788376498413332718" target="_blank" rel="noopener noreferrer">
+              <span class="link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="2" width="12" height="20" rx="2.5"/>
+                  <path d="M10 18h4"/>
+                </svg>
+              </span>
+              <span class="link-label">My Mobile Apps</span>
+              <span class="link-meta" aria-hidden="true">Google Play</span>
+              <span class="link-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7M9 7h8v8"/>
+                </svg>
+              </span>
+              <span class="visually-hidden"> (opens in new tab)</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="link-row" href="https://strava.com/athletes/15289083" target="_blank" rel="noopener noreferrer">
+              <span class="link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m4 17 5-10 4 7 2-3 5 6H4Z"/>
+                </svg>
+              </span>
+              <span class="link-label">Strava</span>
+              <span class="link-meta" aria-hidden="true">Endurance Cycling</span>
+              <span class="link-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7M9 7h8v8"/>
+                </svg>
+              </span>
+              <span class="visually-hidden"> (opens in new tab)</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="link-row" href="https://unsplash.com/@jiltedsnowman" target="_blank" rel="noopener noreferrer">
+              <span class="link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 4h6v4H9z"/>
+                  <path d="M4 11h5v4h6v-4h5v9H4z"/>
+                </svg>
+              </span>
+              <span class="link-label">Unsplash</span>
+              <span class="link-meta" aria-hidden="true">@jiltedsnowman</span>
+              <span class="link-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7M9 7h8v8"/>
+                </svg>
+              </span>
+              <span class="visually-hidden"> (opens in new tab)</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="link-row" href="https://maps.app.goo.gl/B16u74Jp2k3XwYuXA" target="_blank" rel="noopener noreferrer">
+              <span class="link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10Z"/>
+                  <circle cx="12" cy="11" r="2.2"/>
+                </svg>
+              </span>
+              <span class="link-label">Google Maps</span>
+              <span class="link-meta" aria-hidden="true">Reviews &amp; Photos</span>
+              <span class="link-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7M9 7h8v8"/>
+                </svg>
+              </span>
+              <span class="visually-hidden"> (opens in new tab)</span>
+            </a>
+          </li>
+        </ul>
       </nav>
 
-      <!-- Footer -->
-      <footer class="footer" aria-label="Page footer">
-        <small>Made by Srinivasa Yadav © 2025</small>
+      <footer class="footer">
+        <small>Made by Srinivasa Yadav © 2026</small>
       </footer>
-    </section>
+    </div>
   </main>
 
-  <!-- JavaScript -->
   <script src="./assets/app.js"></script>
 </body>
 </html>

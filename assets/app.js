@@ -1,40 +1,55 @@
-// app.js – toggles between light and dark themes
 (function () {
-  const root = document.documentElement;
-  const body = document.body;
-  const toggleBtn = document.getElementById('themeToggle');
-  const emoji = document.getElementById('themeEmoji');
+  const STORAGE_KEY = "color-scheme";
+  const meta = document.querySelector('meta[name="color-scheme"]');
+  const toggleBtn = document.getElementById("themeToggle");
+  if (!meta || !toggleBtn) return;
 
-  // Detect system preference
-  const prefersDark = () =>
-    window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  const darkQuery = window.matchMedia
+    ? window.matchMedia("(prefers-color-scheme: dark)")
+    : null;
 
-  // Apply the chosen theme to DOM
-  function applyTheme(theme) {
-    body.setAttribute('data-theme', theme);
-    root.setAttribute('data-color-scheme', theme);
-    emoji.textContent = theme === 'dark' ? '☀️' : '🌙';
+  function getSystemScheme() {
+    return darkQuery && darkQuery.matches ? "dark" : "light";
   }
 
-  // Initialise on page load
-  applyTheme(prefersDark() ? 'dark' : 'light');
+  function getStoredScheme() {
+    try {
+      const value = localStorage.getItem(STORAGE_KEY);
+      return value === "light" || value === "dark" ? value : null;
+    } catch {
+      return null;
+    }
+  }
 
-  // Toggle handler
-  toggleBtn.addEventListener('click', () => {
-    const current = body.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
-    const next = current === 'dark' ? 'light' : 'dark';
-    applyTheme(next);
+  function setStoredScheme(value) {
+    try {
+      if (value) {
+        localStorage.setItem(STORAGE_KEY, value);
+      } else {
+        localStorage.removeItem(STORAGE_KEY);
+      }
+    } catch {
+      // Ignore storage errors when site data is blocked
+    }
+  }
+
+  function applyMetaScheme(stored) {
+    meta.content = stored || "light dark";
+  }
+
+  toggleBtn.addEventListener("click", function () {
+    const system = getSystemScheme();
+    const current = getStoredScheme() || system;
+    const target = current === "dark" ? "light" : "dark";
+    const nextStored = target === system ? null : target;
+
+    setStoredScheme(nextStored);
+    applyMetaScheme(nextStored);
   });
 
-  // Keep in sync with system changes if user hasn't clicked yet
-  let userInteracted = false;
-  toggleBtn.addEventListener('click', () => (userInteracted = true));
-
-  if (window.matchMedia) {
-    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
-      if (!userInteracted) {
-        applyTheme(e.matches ? 'dark' : 'light');
-      }
-    });
-  }
+  window.addEventListener("storage", function (event) {
+    if (event.key === STORAGE_KEY) {
+      applyMetaScheme(getStoredScheme());
+    }
+  });
 })();
