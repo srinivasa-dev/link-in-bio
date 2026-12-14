@@ -1,0 +1,736 @@
+/* ==========================================================================
+   Flat Pastel Link-in-Bio Template — 6 Selectable Light/Dark Palettes
+   Set <html lang="en" data-palette="matcha"> (or preview via ?palette=...)
+   Palettes: matcha | newsprint-clay | lavender-mist | peach-blossom | powder-sky | butter-sage
+   ========================================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  /* Default Palette: matcha */
+  --p-canvas-light: #eff4ed;
+  --p-shell-light: #f6f9f4;
+  --p-surface-light: #fafbf8;
+  --p-surface-hover-light: #e5eee4;
+  --p-soft-light: #dfece0;
+  --p-chip-light: #fafbf8;
+  --p-chip-hover-light: #cfe1d1;
+  --p-text-light: #1a241e;
+  --p-text-muted-light: #4b5d52;
+  --p-accent-light: #355c48;
+  --p-border-light: #c8d6c9;
+  --p-border-strong-light: #7c9783;
+
+  --p-canvas-dark: #141916;
+  --p-shell-dark: #181f1b;
+  --p-surface-dark: #1e2722;
+  --p-surface-hover-dark: #26322b;
+  --p-soft-dark: #212e27;
+  --p-chip-dark: #29382f;
+  --p-chip-hover-dark: #34473c;
+  --p-text-dark: #edf3ee;
+  --p-text-muted-dark: #a7bcb0;
+  --p-accent-dark: #a8cbb4;
+  --p-border-dark: #314037;
+  --p-border-strong-dark: #5c7566;
+}
+
+:root[data-palette="newsprint-clay"] {
+  --p-canvas-light: #efe7d8;
+  --p-shell-light: #f5efe3;
+  --p-surface-light: #faf7f0;
+  --p-surface-hover-light: #ebe1cf;
+  --p-soft-light: #e6d8c3;
+  --p-chip-light: #faf7f0;
+  --p-chip-hover-light: #decab0;
+  --p-text-light: #241e1b;
+  --p-text-muted-light: #61544d;
+  --p-accent-light: #8c4a2f;
+  --p-border-light: #ddd0be;
+  --p-border-strong-light: #9e8b7b;
+
+  --p-canvas-dark: #1a1512;
+  --p-shell-dark: #201a16;
+  --p-surface-dark: #241d19;
+  --p-surface-hover-dark: #2e2520;
+  --p-soft-dark: #2b211c;
+  --p-chip-dark: #352923;
+  --p-chip-hover-dark: #43342d;
+  --p-text-dark: #f5efe7;
+  --p-text-muted-dark: #c4b5a9;
+  --p-accent-dark: #df9f84;
+  --p-border-dark: #3b302a;
+  --p-border-strong-dark: #7a695d;
+}
+
+:root[data-palette="lavender-mist"] {
+  --p-canvas-light: #f1f0f8;
+  --p-shell-light: #f7f6fc;
+  --p-surface-light: #faf9fe;
+  --p-surface-hover-light: #e7e5f4;
+  --p-soft-light: #e2dff2;
+  --p-chip-light: #faf9fe;
+  --p-chip-hover-light: #d5d1eb;
+  --p-text-light: #1e1d2b;
+  --p-text-muted-light: #54526b;
+  --p-accent-light: #524d88;
+  --p-border-light: #d5d3e6;
+  --p-border-strong-light: #8d89a8;
+
+  --p-canvas-dark: #15141e;
+  --p-shell-dark: #1a1824;
+  --p-surface-dark: #1e1c29;
+  --p-surface-hover-dark: #272436;
+  --p-soft-dark: #242133;
+  --p-chip-dark: #2c293e;
+  --p-chip-hover-dark: #38344f;
+  --p-text-dark: #f0eff9;
+  --p-text-muted-dark: #b5b2cf;
+  --p-accent-dark: #beb9eb;
+  --p-border-dark: #35324a;
+  --p-border-strong-dark: #6c688c;
+}
+
+:root[data-palette="peach-blossom"] {
+  --p-canvas-light: #faf0ec;
+  --p-shell-light: #fcf5f2;
+  --p-surface-light: #fff9f6;
+  --p-surface-hover-light: #f3e2dc;
+  --p-soft-light: #efdad2;
+  --p-chip-light: #fff9f6;
+  --p-chip-hover-light: #e8cabf;
+  --p-text-light: #261d1a;
+  --p-text-muted-light: #665049;
+  --p-accent-light: #944636;
+  --p-border-light: #e4cec7;
+  --p-border-strong-light: #a6857b;
+
+  --p-canvas-dark: #1c1614;
+  --p-shell-dark: #211a18;
+  --p-surface-dark: #261e1c;
+  --p-surface-hover-dark: #312724;
+  --p-soft-dark: #2e2320;
+  --p-chip-dark: #382b28;
+  --p-chip-hover-dark: #473632;
+  --p-text-dark: #f9efec;
+  --p-text-muted-dark: #ccb3ab;
+  --p-accent-dark: #e7a696;
+  --p-border-dark: #423430;
+  --p-border-strong-dark: #80645c;
+}
+
+:root[data-palette="powder-sky"] {
+  --p-canvas-light: #ecf4f8;
+  --p-shell-light: #f3f8fb;
+  --p-surface-light: #f7fbfe;
+  --p-surface-hover-light: #dfedf4;
+  --p-soft-light: #d7e8f2;
+  --p-chip-light: #f7fbfe;
+  --p-chip-hover-light: #c6dfec;
+  --p-text-light: #162229;
+  --p-text-muted-light: #495d69;
+  --p-accent-light: #2e637d;
+  --p-border-light: #c8dce6;
+  --p-border-strong-light: #7995a4;
+
+  --p-canvas-dark: #121a20;
+  --p-shell-dark: #161f26;
+  --p-surface-dark: #1a242b;
+  --p-surface-hover-dark: #222f38;
+  --p-soft-dark: #1f2b33;
+  --p-chip-dark: #263540;
+  --p-chip-hover-dark: #314452;
+  --p-text-dark: #ecf4f8;
+  --p-text-muted-dark: #a8bec9;
+  --p-accent-dark: #92c5de;
+  --p-border-dark: #2e3f4a;
+  --p-border-strong-dark: #5a7685;
+}
+
+:root[data-palette="butter-sage"] {
+  --p-canvas-light: #f8f5ea;
+  --p-shell-light: #faf8f0;
+  --p-surface-light: #fcfbf5;
+  --p-surface-hover-light: #efeada;
+  --p-soft-light: #eae4cf;
+  --p-chip-light: #fcfbf5;
+  --p-chip-hover-light: #dfd7bc;
+  --p-text-light: #242218;
+  --p-text-muted-light: #5c5842;
+  --p-accent-light: #595524;
+  --p-border-light: #dfd9c3;
+  --p-border-strong-light: #969072;
+
+  --p-canvas-dark: #191812;
+  --p-shell-dark: #1e1d16;
+  --p-surface-dark: #232119;
+  --p-surface-hover-dark: #2d2b20;
+  --p-soft-dark: #2b281e;
+  --p-chip-dark: #343125;
+  --p-chip-hover-dark: #423e2f;
+  --p-text-dark: #f5f2e4;
+  --p-text-muted-dark: #c2bca3;
+  --p-accent-dark: #d6cfa0;
+  --p-border-dark: #3b382a;
+  --p-border-strong-dark: #757056;
+}
+
+:root {
+  /* Semantic Defaults (Light) */
+  --bg-canvas: var(--p-canvas-light);
+  --bg-shell: var(--p-shell-light);
+  --bg-surface: var(--p-surface-light);
+  --bg-surface-hover: var(--p-surface-hover-light);
+  --bg-soft: var(--p-soft-light);
+  --bg-chip: var(--p-chip-light);
+  --bg-chip-hover: var(--p-chip-hover-light);
+  --text-primary: var(--p-text-light);
+  --text-secondary: var(--p-text-muted-light);
+  --accent: var(--p-accent-light);
+  --border-subtle: var(--p-border-light);
+  --border-strong: var(--p-border-strong-light);
+
+  /* Typography & Radii */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --radius-shell: 24px;
+  --radius-row: 14px;
+  --radius-pill: 999px;
+  --target-min: 44px;
+
+  accent-color: var(--accent);
+  scrollbar-color: var(--border-strong) var(--bg-canvas);
+}
+
+/* Fallback for browsers without light-dark() */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-canvas: var(--p-canvas-dark);
+    --bg-shell: var(--p-shell-dark);
+    --bg-surface: var(--p-surface-dark);
+    --bg-surface-hover: var(--p-surface-hover-dark);
+    --bg-soft: var(--p-soft-dark);
+    --bg-chip: var(--p-chip-dark);
+    --bg-chip-hover: var(--p-chip-hover-dark);
+    --text-primary: var(--p-text-dark);
+    --text-secondary: var(--p-text-muted-dark);
+    --accent: var(--p-accent-dark);
+    --border-subtle: var(--p-border-dark);
+    --border-strong: var(--p-border-strong-dark);
+  }
+}
+
+/* Explicit override sync from <meta name="color-scheme"> */
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+@supports (color: light-dark(white, black)) {
+  :root {
+    --bg-canvas: light-dark(var(--p-canvas-light), var(--p-canvas-dark));
+    --bg-shell: light-dark(var(--p-shell-light), var(--p-shell-dark));
+    --bg-surface: light-dark(var(--p-surface-light), var(--p-surface-dark));
+    --bg-surface-hover: light-dark(var(--p-surface-hover-light), var(--p-surface-hover-dark));
+    --bg-soft: light-dark(var(--p-soft-light), var(--p-soft-dark));
+    --bg-chip: light-dark(var(--p-chip-light), var(--p-chip-dark));
+    --bg-chip-hover: light-dark(var(--p-chip-hover-light), var(--p-chip-hover-dark));
+    --text-primary: light-dark(var(--p-text-light), var(--p-text-dark));
+    --text-secondary: light-dark(var(--p-text-muted-light), var(--p-text-muted-dark));
+    --accent: light-dark(var(--p-accent-light), var(--p-accent-dark));
+    --border-subtle: light-dark(var(--p-border-light), var(--p-border-dark));
+    --border-strong: light-dark(var(--p-border-strong-light), var(--p-border-strong-dark));
+  }
+}
+
+/* ==========================================================================
+   Reset & Base
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-block-size: 100dvb;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--text-primary);
+  background-color: var(--bg-canvas);
+  overflow-wrap: break-word;
+}
+
+h1,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+img,
+svg {
+  display: block;
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  inline-size: 1px !important;
+  block-size: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+:where(a:any-link, button, summary):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   Page & Responsive Shell (Mobile -> Tablet -> Desktop)
+   ========================================================================== */
+
+.page {
+  min-block-size: 100dvb;
+  display: grid;
+  place-items: start center;
+  padding-block-start: max(1.25rem, env(safe-area-inset-top));
+  padding-block-end: max(2rem, env(safe-area-inset-bottom));
+  padding-inline-start: max(1rem, env(safe-area-inset-left));
+  padding-inline-end: max(1rem, env(safe-area-inset-right));
+}
+
+.shell {
+  position: relative;
+  inline-size: 100%;
+  max-inline-size: 32rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .page {
+    place-items: center;
+    padding-block: clamp(2rem, 5dvb, 3.5rem);
+    padding-inline: 2rem;
+  }
+
+  .shell {
+    max-inline-size: 36rem;
+    padding: clamp(1.75rem, 3.5vw, 2.5rem);
+    background-color: var(--bg-shell);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-shell);
+    gap: 1.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .shell {
+    max-inline-size: 40rem;
+    padding: 2.75rem;
+  }
+}
+
+/* ==========================================================================
+   Theme Toggle Button (Synced with <meta name="color-scheme">)
+   ========================================================================== */
+
+.theme-toggle {
+  position: absolute;
+  inset-block-start: 0.25rem;
+  inset-inline-end: 0;
+  min-inline-size: var(--target-min);
+  min-block-size: var(--target-min);
+  padding: 0;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+@media (min-width: 640px) {
+  .theme-toggle {
+    inset-block-start: 1.5rem;
+    inset-inline-end: 1.5rem;
+  }
+}
+
+.theme-toggle:hover {
+  background-color: var(--bg-surface-hover);
+  border-color: var(--border-strong);
+}
+
+.theme-icon svg {
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+}
+
+.theme-icon--light {
+  display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-icon--dark {
+    display: none;
+  }
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-icon--light {
+    display: inline-flex;
+  }
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-icon--dark {
+  display: none;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-icon--light {
+  display: inline-flex;
+}
+
+/* ==========================================================================
+   Profile Header
+   ========================================================================== */
+
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.5rem;
+  padding-block-start: 0.5rem;
+}
+
+.avatar {
+  inline-size: clamp(5.25rem, 4.5rem + 2.5vw, 6.25rem);
+  block-size: auto;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: var(--bg-soft);
+  border: 2px solid var(--border-strong);
+  margin-block-end: 0.35rem;
+}
+
+.name {
+  font-size: clamp(1.375rem, 1.15rem + 1vw, 1.75rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.subtitle {
+  font-size: clamp(0.9375rem, 0.9rem + 0.2vw, 1rem);
+  color: var(--text-secondary);
+  text-wrap: pretty;
+}
+
+/* ==========================================================================
+   Links Stack + Container Query Adaptation
+   ========================================================================== */
+
+.links-nav {
+  container: links / inline-size;
+}
+
+.links-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.link-row {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  min-block-size: max(3.125rem, var(--target-min));
+  padding-block: 0.75rem;
+  padding-inline: 1rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-row);
+  color: var(--text-primary);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.96875rem;
+}
+
+.link-row:hover {
+  background-color: var(--bg-surface-hover);
+  border-color: var(--border-strong);
+}
+
+.link-icon {
+  inline-size: 2rem;
+  block-size: 2rem;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background-color: var(--bg-soft);
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.link-icon svg {
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+}
+
+.link-label {
+  flex: 1 1 auto;
+  min-inline-size: 0;
+}
+
+.link-meta {
+  display: none;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.link-arrow,
+.disclosure-chevron {
+  flex-shrink: 0;
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.link-arrow svg,
+.disclosure-chevron svg {
+  inline-size: 1.0625rem;
+  block-size: 1.0625rem;
+}
+
+@container links (inline-size > 28rem) {
+  .link-row {
+    padding-inline: 1.125rem;
+  }
+
+  .link-meta {
+    display: inline-block;
+  }
+}
+
+/* ==========================================================================
+   Expandable Disclosure Card (Optional Topics / Sub-links)
+   ========================================================================== */
+
+.disclosure-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-row);
+}
+
+.disclosure-card[open] {
+  background-color: var(--bg-soft);
+  border-color: var(--border-strong);
+}
+
+.disclosure-trigger {
+  list-style: none;
+  cursor: pointer;
+  border: 0;
+  background: transparent;
+}
+
+.disclosure-trigger::-webkit-details-marker {
+  display: none;
+}
+
+.disclosure-card[open] .disclosure-trigger:hover {
+  background-color: transparent;
+}
+
+.disclosure-card[open] .disclosure-chevron {
+  rotate: 180deg;
+  color: var(--accent);
+}
+
+.disclosure-panel {
+  padding-block-start: 0.25rem;
+  padding-block-end: 1rem;
+  padding-inline: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+@container links (inline-size > 28rem) {
+  .disclosure-panel {
+    padding-inline: 1.125rem;
+  }
+}
+
+.disclosure-accounts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 0.5rem;
+}
+
+.disclosure-account-link {
+  min-block-size: var(--target-min);
+  padding-block: 0.625rem;
+  padding-inline: 0.875rem;
+  background-color: var(--bg-chip);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  color: var(--text-primary);
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.125rem;
+  font-size: 0.84375rem;
+}
+
+.disclosure-account-link:hover {
+  background-color: var(--bg-chip-hover);
+  border-color: var(--border-strong);
+}
+
+.account-kind {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.account-handle {
+  color: var(--text-primary);
+  font-weight: 500;
+  overflow-wrap: break-word;
+}
+
+.disclosure-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.topic-pill {
+  min-block-size: var(--target-min);
+  padding-block: 0.375rem;
+  padding-inline: 0.75rem;
+  background-color: var(--bg-chip);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+}
+
+.topic-pill:hover {
+  background-color: var(--bg-chip-hover);
+  border-color: var(--border-strong);
+}
+
+/* ==========================================================================
+   Motion (Only when user has not requested reduced motion)
+   ========================================================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+  .theme-toggle,
+  .link-row,
+  .disclosure-card,
+  .disclosure-account-link,
+  .topic-pill {
+    transition:
+      background-color 160ms ease,
+      border-color 160ms ease;
+  }
+
+  .disclosure-chevron {
+    transition: rotate 200ms ease;
+  }
+
+  details.disclosure-card::details-content {
+    interpolate-size: allow-keywords;
+    overflow: clip;
+    contain: layout;
+    transition:
+      block-size 220ms ease,
+      content-visibility 220ms ease,
+      display 220ms ease;
+    transition-behavior: allow-discrete;
+  }
+
+  details.disclosure-card:not([open])::details-content {
+    block-size: 0;
+  }
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+.footer {
+  text-align: center;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  padding-block-start: 0.25rem;
+}
+
+.footer-link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 24px;
+}
+
+.footer-link:hover {
+  color: var(--text-primary);
+}
+
+/* ==========================================================================
+   Forced Colors Mode (Windows High Contrast)
+   ========================================================================== */
+
+@media (forced-colors: active) {
+  .shell,
+  .theme-toggle,
+  .link-row,
+  .disclosure-card,
+  .disclosure-account-link,
+  .topic-pill {
+    border: 1px solid CanvasText;
+  }
+
+  .avatar {
+    border-color: CanvasText;
+  }
+
+  :where(a:any-link, button, summary):focus-visible {
+    outline: 2px solid Highlight;
+  }
+}

@@ -1,6 +1,35 @@
-MIT License
+Copyright (c) 2025-2026 Srinivasa Yadav
 
-Copyright (c) 2025 Srinivasa Yadav
+This repository uses a dual license so anyone can reuse the template freely while keeping visible attribution intact.
+
+================================================================================
+1. Template Design, Markup & Visual Assets — CC BY 4.0
+   Applies to: HTML, CSS, SVG icons, images, and layout structure
+================================================================================
+
+Licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0). To view a copy of this license, visit:
+https://creativecommons.org/licenses/by/4.0/
+
+Under CC BY 4.0, you are free to:
+- Share: copy and redistribute the material in any medium or format.
+- Adapt: remix, transform, and build upon the material for any purpose, even
+  commercially.
+
+Under the following terms:
+- Attribution: You must give appropriate credit, provide a link to the license
+  or source repository, and indicate if changes were made. For any published
+  site built from this template, keep a visible footer attribution linking to:
+  https://github.com/srinivasa-dev/link-in-bio
+
+Note: Personal portrait assets (`assets/images/profile-pic.jpg` and
+`assets/images/profile-matcha.jpg`) represent Srinivasa Yadav and must not be
+used to impersonate the original author. Replace them with your own avatar.
+
+================================================================================
+2. JavaScript & Setup Scripts — MIT License
+   Applies to: assets/app.js, template/assets/app.js, setup.sh
+================================================================================
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
